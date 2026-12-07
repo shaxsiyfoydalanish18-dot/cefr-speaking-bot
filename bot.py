@@ -247,30 +247,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
-
-2. Kerakli kutubxonalar
-
-Yangi fayl yarating: "requirements.txt"
-
-Ichiga yozing:
-
-python-telegram-bot
-openai
-
-3. Muhim!
-
-Bot ishlashi uchun ikkita maxfiy kalit kerak:
-
-- "BOT_TOKEN" — BotFather orqali olinadi.
-- "OPENAI_API_KEY" — OpenAI API orqali olinadi.
-
-Ularni hostingdagi environment variables bo‘limiga kiritish kerak.
-
-Eslatma: OpenAI API ishlatish pullik bo‘lishi mumkin.
-
-4. Keyingi qadam
-
-Avval "bot.py" kodini GitHub'ga joylashtiring.
-
-Tayyor bo‘lgach, skrinshot yuboring. Keyin uni PythonAnywhere orqali ishga tushirishni ko‘rsataman.
+    main(
